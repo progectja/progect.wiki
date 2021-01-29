@@ -1,9 +1,4 @@
-`<!DOCTYPE html>
-<html>
-	<head>
-	</head>
-	<body>
-        <div class="card card-4">
+<pre><code>        <div class="card card-4">
 			<ul class="price">
 				<li class="header">20GB</li>
 				<li class="grey">$ 9.99 / year</li>
@@ -13,18 +8,4 @@
 				<li>1GB Bandwidth</li>
 				<li class="grey"><a href="#" class="button">Sign Up</a></li>
 			</ul>
-		</div>
-
-</div>
-
- <script>
-	var iquemi = "hola";
-	iquemi = document.getElementsByClassName('cp_embed_iframe');
-	alert (iquemi);		
-</script>
-	
-	
-</body>
-
-
-</html>`
+		</div></code></pre>
